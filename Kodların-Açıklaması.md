@@ -20,3 +20,5 @@ olcum adında bir fonksiyon tanımlanmıştır. Bu fonksiyon dahilinde DHT11 'de
 olcum fonksiyonunun yerel değişkeni channel'a thingpseak id ve API key atanmıştır. Herhangi bir hata olmaması durumunda veri 15 saniyede 1 Thingspeak cloud'una gönderilecektir.
 
 NOT: 15 saniyede 1 gönderilmesinin sebebi; Thingspeak'in Free account kullanan kullanıcılara 15snde bir veri gönderimine izin vermesinden dolayıdır.
+konsola yazılan kodlar;
+python dht11_projem.py //komutuyla çalıştırılmıştır
