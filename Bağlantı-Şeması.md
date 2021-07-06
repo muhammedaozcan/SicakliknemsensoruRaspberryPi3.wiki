@@ -1,12 +1,12 @@
 Aşağıda Raspberry Pi 3 b 'nin pin numaraları gösterilmiştir.
 
-![](https://www.raspberrypi.org/documentation/usage/gpio/images/GPIO.png)
+![](https://github.com/muhammedaozcan/SicakliknemsensoruRaspberryPi3/blob/main/proje%20g%C3%B6rselleri/GPIO.png?raw=true)
 
 
 Bu doğrultuda yukarıdaki 16 numaralı pin'e DHT11 'in Signal bacağı bağlanmıştır, 
 
 
-![](https://www.raspberrypi.org/documentation/usage/gpio/images/GPIO-Pinout-Diagram-2.png)
+![](https://github.com/muhammedaozcan/SicakliknemsensoruRaspberryPi3/blob/main/proje%20g%C3%B6rselleri/GPIO-Pinout-Diagram-2.png?raw=true)
 
 Yukarıdaki Şekildeki 1 numaralı pinden 5V beslemesine direk olarak bağlanmıştır ve Ground yukarıdaki şekildeki 6 numaralı pinden alınmıştır.
 
